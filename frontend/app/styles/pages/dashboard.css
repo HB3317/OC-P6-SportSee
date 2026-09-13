@@ -1,0 +1,128 @@
+.dashboard {
+    width: clamp(
+        944px,
+        73vw,
+        1400px
+    );
+
+    margin: 0 auto;
+}
+
+
+/* =========================================================
+   TITLES
+   ========================================================= */
+
+.dashboard__section-title {
+    margin: 0;
+
+    color: #111111;
+
+    font-size: clamp(
+        18px,
+        1.4vw,
+        24px
+    );
+
+    font-weight: 500;
+}
+
+
+/* =========================================================
+   PERFORMANCES
+   ========================================================= */
+
+.dashboard-performances {
+    margin-top: clamp(
+        75px,
+        7.4vw,
+        125px
+    );
+}
+
+.dashboard-performances__grid {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 445fr)
+        minmax(0, 583fr);
+
+    gap: clamp(
+        20px,
+        1.7vw,
+        32px
+    );
+
+    width: 100%;
+
+    margin-top: clamp(
+        28px,
+        2.5vw,
+        44px
+    );
+}
+
+.dashboard-performances__grid .distance-chart,
+.dashboard-performances__grid .heart-rate-chart {
+    width: 100%;
+    max-width: none;
+}
+
+
+/* =========================================================
+   CURRENT WEEK
+   ========================================================= */
+
+.dashboard-week {
+    margin-top: clamp(
+        60px,
+        4.9vw,
+        90px
+    );
+}
+
+.dashboard-week__heading {
+    display: flex;
+    flex-direction: column;
+
+    gap: 8px;
+
+    margin-bottom: clamp(
+        30px,
+        2.6vw,
+        45px
+    );
+}
+
+.dashboard-week__dates {
+    margin: 0;
+
+    color: #707070;
+
+    font-size: clamp(
+        10px,
+        0.83vw,
+        13px
+    );
+}
+
+.dashboard-week__grid {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 450fr)
+        minmax(0, 572fr);
+
+    gap: clamp(
+        24px,
+        2.1vw,
+        38px
+    );
+
+    width: 100%;
+}
+
+.dashboard-week__grid .weekly-goal-chart {
+    width: 100%;
+    max-width: none;
+}

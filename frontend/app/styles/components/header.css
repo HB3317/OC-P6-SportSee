@@ -1,0 +1,117 @@
+/* =========================================================
+   HEADER
+   Figma Frame 2582 :
+   largeur utile maximale = 1140px
+   hauteur = 49px
+   y = 35px
+   ========================================================= */
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: clamp(
+        944px,
+        79.2vw,
+        1500px
+    );
+
+    height: 49px;
+
+    margin:
+        clamp(25px, 2.4vw, 45px)
+        auto
+        0;
+}
+
+
+/* =========================================================
+   NAVIGATION
+   Figma : 461 × 49
+   ========================================================= */
+
+.header__navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: clamp(
+        420px,
+        32vw,
+        520px
+    );
+
+    height: 49px;
+
+    padding: 0 clamp(32px, 3.3vw, 52px);
+
+    border-radius: 24.5px;
+
+    background: rgba(255, 255, 255, 0.9);
+}
+
+
+/* =========================================================
+   LINKS
+   ========================================================= */
+
+.header__link,
+.header__logout {
+    margin: 0;
+    padding: 0;
+
+    border: 0;
+    background: transparent;
+
+    font-family: inherit;
+    font-size: clamp(11px, 0.83vw, 14px);
+    font-weight: 400;
+    line-height: 17px;
+
+    white-space: nowrap;
+}
+
+.header__link {
+    color: #111111;
+    text-decoration: none;
+}
+
+.header__logout {
+    color: #0b23f4;
+    cursor: pointer;
+}
+
+
+
+/* =========================================================
+   SEPARATOR
+   ========================================================= */
+
+.header__separator {
+    flex-shrink: 0;
+
+    width: 1px;
+    height: 17px;
+
+    background: #0b23f4;
+}
+
+/* =========================================================
+   1024px DESKTOP
+   ========================================================= */
+
+@media (max-width: 1100px) {
+    .header {
+        width: calc(100% - 48px);
+
+        margin-top: 25px;
+    }
+
+    .header__navigation {
+        width: 440px;
+
+        padding-right: 36px;
+        padding-left: 36px;
+    }
+}

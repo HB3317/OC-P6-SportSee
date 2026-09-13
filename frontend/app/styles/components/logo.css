@@ -1,0 +1,351 @@
+/* =========================================================
+   SPORTSEE LOGO
+   ========================================================= */
+
+.sportsee-logo {
+    display: inline-flex;
+    align-items: center;
+
+    width: 157px;
+    height: 24px;
+}
+
+.sportsee-logo--icon-only {
+    width: 19px;
+}
+
+
+/* =========================================================
+   ICON
+   ========================================================= */
+
+.sportsee-logo__icon {
+    position: relative;
+
+    flex-shrink: 0;
+
+    width: 19px;
+    height: 20.66px;
+
+    margin-right: 5px;
+}
+
+
+/* =========================================================
+   BARS
+   ========================================================= */
+
+.sportsee-logo__bar {
+    position: absolute;
+    top: 0;
+
+    width: 3px;
+    height: 20.66px;
+}
+
+.sportsee-logo__bar--1 {
+    left: 0;
+}
+
+.sportsee-logo__bar--2 {
+    left: 4px;
+}
+
+.sportsee-logo__bar--3 {
+    left: 8px;
+}
+
+.sportsee-logo__bar--4 {
+    left: 12px;
+}
+
+.sportsee-logo__bar--5 {
+    left: 16px;
+}
+
+
+/* =========================================================
+   BAR SEGMENTS
+   ========================================================= */
+
+.sportsee-logo__segment {
+    position: absolute;
+    left: 0;
+
+    display: block;
+
+    width: 3px;
+
+    border-radius: 1.5px;
+
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+
+
+/*
+   Segment supérieur
+   Dégradé rose / rouge issu du SVG
+*/
+
+.sportsee-logo__segment--top {
+    z-index: 2;
+
+    background: linear-gradient(
+        to bottom,
+        #f99885 0%,
+        #df392b 100%
+    );
+}
+
+
+/*
+   Segment inférieur
+   Dégradé rouge / bleu issu du SVG
+*/
+
+.sportsee-logo__segment--bottom {
+    z-index: 1;
+
+    background: linear-gradient(
+        to bottom,
+        #f4320b 0%,
+        #5465f7 100%
+    );
+}
+
+
+/* =========================================================
+   BAR 1
+   ========================================================= */
+
+.sportsee-logo__bar--1 .sportsee-logo__segment--top {
+    animation-name: sportsee-bar-1-top;
+}
+
+.sportsee-logo__bar--1 .sportsee-logo__segment--bottom {
+    top: 11px;
+    height: 8px;
+}
+
+@keyframes sportsee-bar-1-top {
+    0% {
+        top: 3.3281px;
+        height: 11px;
+
+        animation-timing-function:
+            cubic-bezier(0.68, -0.6, 0.32, 1.6);
+    }
+
+    66.666% {
+        top: 8.3282px;
+        height: 11px;
+
+        animation-timing-function:
+            cubic-bezier(0.68, -0.6, 0.32, 1.6);
+    }
+
+    100% {
+        top: 3.3281px;
+        height: 11px;
+    }
+}
+
+
+/* =========================================================
+   BAR 2
+   ========================================================= */
+
+.sportsee-logo__bar--2 .sportsee-logo__segment--top {
+    animation-name: sportsee-bar-2-top;
+}
+
+.sportsee-logo__bar--2 .sportsee-logo__segment--bottom {
+    animation-name: sportsee-bar-2-bottom;
+}
+
+@keyframes sportsee-bar-2-top {
+    0% {
+        top: 0;
+        height: 14px;
+
+        animation-timing-function:
+            cubic-bezier(0.68, -0.6, 0.32, 1.6);
+    }
+
+    66.666% {
+        top: 7px;
+        height: 14px;
+
+        animation-timing-function:
+            cubic-bezier(0.68, -0.6, 0.32, 1.6);
+    }
+
+    100% {
+        top: 0;
+        height: 14px;
+    }
+}
+
+@keyframes sportsee-bar-2-bottom {
+    0% {
+        top: 5.6562px;
+        height: 15px;
+
+        animation-timing-function:
+            cubic-bezier(0.68, -0.6, 0.32, 1.6);
+    }
+
+    66.666% {
+        top: 7.5938px;
+        height: 13px;
+
+        animation-timing-function:
+            cubic-bezier(0.68, -0.6, 0.32, 1.6);
+    }
+
+    100% {
+        top: 5.6562px;
+        height: 15px;
+    }
+}
+
+
+/* =========================================================
+   BAR 3
+   ========================================================= */
+
+.sportsee-logo__bar--3 .sportsee-logo__segment--top {
+    animation-name: sportsee-bar-3-top;
+}
+
+.sportsee-logo__bar--3 .sportsee-logo__segment--bottom {
+    top: 11.3281px;
+    height: 5px;
+}
+
+@keyframes sportsee-bar-3-top {
+    0% {
+        top: 2px;
+        height: 12px;
+
+        animation-timing-function:
+            cubic-bezier(0.68, -0.6, 0.32, 1.6);
+    }
+
+    66.666% {
+        top: 5px;
+        height: 12px;
+
+        animation-timing-function:
+            cubic-bezier(0.68, -0.6, 0.32, 1.6);
+    }
+
+    100% {
+        top: 2px;
+        height: 12px;
+    }
+}
+
+
+/* =========================================================
+   BAR 4
+   ========================================================= */
+
+.sportsee-logo__bar--4 .sportsee-logo__segment--top {
+    animation-name: sportsee-bar-4-top;
+}
+
+.sportsee-logo__bar--4 .sportsee-logo__segment--bottom {
+    top: 11px;
+    height: 9px;
+}
+
+@keyframes sportsee-bar-4-top {
+    0% {
+        top: 5px;
+        height: 9px;
+
+        animation-timing-function:
+            cubic-bezier(0.68, -0.6, 0.32, 1.6);
+    }
+
+    66.666% {
+        top: 11px;
+        height: 9px;
+
+        animation-timing-function:
+            cubic-bezier(0.68, -0.6, 0.32, 1.6);
+    }
+
+    100% {
+        top: 5px;
+        height: 9px;
+    }
+}
+
+
+/* =========================================================
+   BAR 5
+   ========================================================= */
+
+.sportsee-logo__bar--5 .sportsee-logo__segment--top {
+    animation-name: sportsee-bar-5-top;
+}
+
+.sportsee-logo__bar--5 .sportsee-logo__segment--bottom {
+    top: 11.3281px;
+    height: 6px;
+}
+
+@keyframes sportsee-bar-5-top {
+    0% {
+        top: 0;
+        height: 14px;
+
+        animation-timing-function:
+            cubic-bezier(0.68, -0.6, 0.32, 1.6);
+    }
+
+    66.666% {
+        top: 4px;
+        height: 14px;
+
+        animation-timing-function:
+            cubic-bezier(0.68, -0.6, 0.32, 1.6);
+    }
+
+    100% {
+        top: 0;
+        height: 14px;
+    }
+}
+
+
+/* =========================================================
+   WORDMARK
+   ========================================================= */
+
+.sportsee-logo__wordmark {
+    display: block;
+
+    color: #0b23f4;
+
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 24px;
+    letter-spacing: -0.8px;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   ACCESSIBILITY
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    .sportsee-logo__segment {
+        animation: none;
+    }
+}

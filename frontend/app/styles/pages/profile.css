@@ -1,0 +1,54 @@
+.profile-page {
+    width: clamp(944px, 79.2vw, 1500px);
+    margin: clamp(30px, 2.65vw, 45px) auto 0;
+}
+
+.profile-page__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 508fr) minmax(0, 575fr);
+    gap: clamp(40px, 3.96vw, 65px);
+    width: 100%;
+}
+
+.profile-page__left {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(14px, 1.1vw, 20px);
+}
+
+.profile-identity-card {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: clamp(150px, 11.46vw, 200px);
+    padding-left: clamp(28px, 2.22vw, 40px);
+    border-radius: 10px;
+    background: #ffffff;
+}
+
+.profile-identity-card .user-identity__picture {
+    width: clamp(92px, 7.22vw, 125px);
+    height: clamp(104px, 8.13vw, 140px);
+}
+
+.profile-identity-card .user-identity__content {
+    margin-left: clamp(20px, 1.67vw, 32px);
+}
+
+.profile-identity-card .user-identity__name {
+    font-size: clamp(18px, 1.53vw, 26px);
+}
+
+.profile-identity-card .user-identity__member {
+    font-size: clamp(10px, 0.83vw, 14px);
+}
+
+@media (max-width: 1100px) {
+    .profile-page__grid {
+        gap: 32px;
+    }
+
+    .profile-identity-card {
+        padding-left: 24px;
+    }
+}

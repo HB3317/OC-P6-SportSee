@@ -1,0 +1,22 @@
+.user-identity {
+    display: flex;
+    align-items: center;
+}
+
+.user-identity__picture {
+    flex-shrink: 0;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.user-identity__name {
+    margin: 0 0 6px;
+    color: #111111;
+    font-weight: 500;
+}
+
+.user-identity__member {
+    margin: 0;
+    color: #707070;
+    font-weight: 400;
+}

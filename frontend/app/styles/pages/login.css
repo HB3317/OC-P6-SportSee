@@ -1,0 +1,157 @@
+/* =========================================================
+   LOGIN PAGE
+   Référence Figma : 1440 × 1024
+   Minimum attendu : 1024 × 768
+   ========================================================= */
+
+.login-page {
+    position: relative;
+
+    width: 100vw;
+    height: 100vh;
+
+    min-width: 1024px;
+    min-height: 768px;
+
+    margin: 0;
+
+    overflow: auto;
+
+    background: #fafafa;
+}
+
+.login-page,
+.login-page * {
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   LEFT COLUMN
+   Figma : 632 / 1440
+   ========================================================= */
+
+.login-page__content {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 43.8888889%;
+    height: 100%;
+
+    min-height: 768px;
+
+    background: #f2f3ff;
+}
+
+
+/* =========================================================
+   LOGO
+   Figma : x = 100 / y = 55
+   ========================================================= */
+
+.login-page__content > .sportsee-logo {
+    position: absolute;
+    top: 55px;
+    left: 100px;
+}
+
+
+/* =========================================================
+   RIGHT VISUAL
+   Figma : x = 632 / width = 808
+   ========================================================= */
+
+.login-page__visual {
+    position: absolute;
+    top: 0;
+    right: 0;
+
+    width: 56.1111111%;
+    height: 100%;
+
+    min-height: 768px;
+
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   BACKGROUND IMAGE
+   ========================================================= */
+
+.login-page__image {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center center;
+}
+
+
+/* =========================================================
+   CAPTION
+   Figma : 288 × 62
+   ========================================================= */
+
+.login-page__caption {
+    position: absolute;
+    right: 24px;
+    bottom: 29px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 288px;
+    height: 62px;
+
+    margin: 0;
+    padding: 0 16px;
+
+    border-radius: 31px;
+
+    background: #ffffff;
+    color: #0b23f4;
+
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 14px;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   SMALL DESKTOP
+   Permet de rester lisible à 1024px.
+   Ce n'est pas une version mobile/tablette.
+   ========================================================= */
+
+@media (max-width: 1180px) {
+    .login-page__content {
+        width: 520px;
+    }
+
+    .login-page__visual {
+        width: calc(100% - 520px);
+    }
+}
+
+
+/* =========================================================
+   LOW DESKTOP HEIGHT
+   Permet de rester entièrement visible à 768px.
+   ========================================================= */
+
+@media (max-height: 850px) {
+    .login-page__content > .sportsee-logo {
+        top: 30px;
+    }
+
+    .login-page__caption {
+        bottom: 16px;
+    }
+}

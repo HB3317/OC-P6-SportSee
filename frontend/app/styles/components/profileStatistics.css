@@ -1,0 +1,34 @@
+.profile-statistics {
+    width: 100%;
+}
+
+.profile-statistics__header {
+    margin: 0 0 clamp(28px, 2.5vw, 42px);
+}
+
+.profile-statistics__title {
+    margin: 0 0 4px;
+
+    color: #111111;
+
+    font-size: clamp(18px, 1.53vw, 26px);
+    font-weight: 500;
+}
+
+.profile-statistics__since {
+    margin: 0;
+
+    color: #707070;
+
+    font-size: clamp(11px, 0.97vw, 16px);
+    font-weight: 400;
+}
+
+.profile-statistics__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: clamp(16px, 1.32vw, 24px);
+
+    width: 100%;
+}

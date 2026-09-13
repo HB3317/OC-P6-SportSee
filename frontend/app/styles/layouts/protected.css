@@ -1,0 +1,46 @@
+/* =========================================================
+   PROTECTED APPLICATION LAYOUT
+   Dashboard / Profile
+   ========================================================= */
+
+.protected-layout {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    min-width: 1024px;
+    min-height: 100vh;
+
+    background: #f2f3ff;
+}
+
+
+/* =========================================================
+   PAGE CONTENT
+
+   Maximum Figma : 1140px
+   Minimum desktop : espace latéral conservé à 1024px
+   ========================================================= */
+
+.protected-layout__content {
+    flex: 1;
+
+    width: 100%;
+
+    padding-top: 70px;
+    padding-bottom: 80px;
+}
+
+
+/* =========================================================
+   1024px DESKTOP
+   ========================================================= */
+
+@media (max-width: 1100px) {
+    .protected-layout__content {
+        width: calc(100% - 48px);
+
+        padding-top: 50px;
+        padding-bottom: 60px;
+    }
+}

@@ -1,0 +1,80 @@
+.weekly-goal-chart {
+    width: 100%;
+    height: clamp(260px, 20vw, 340px);
+
+    padding: clamp(22px, 2vw, 32px);
+
+    border-radius: 10px;
+    background: #ffffff;
+}
+
+.weekly-goal-chart__result {
+    margin: 0;
+
+    color: #0b23f4;
+
+    font-size: clamp(16px, 1.2vw, 20px);
+    font-weight: 600;
+}
+
+.weekly-goal-chart__result span {
+    color: #adb8ff;
+    font-weight: 400;
+}
+
+.weekly-goal-chart__subtitle {
+    margin: 7px 0 0;
+
+    color: #8a8a8a;
+
+    font-size: clamp(9px, 0.7vw, 11px);
+}
+
+.weekly-goal-chart__graph {
+    position: relative;
+
+    width: 65%;
+    height: 70%;
+
+    margin: 5px auto 0;
+}
+
+.weekly-goal-chart__legend {
+    position: absolute;
+
+    display: flex;
+    align-items: center;
+
+    gap: 3px;
+
+    color: #777777;
+
+    font-size: clamp(7px, 0.55vw, 9px);
+
+    white-space: nowrap;
+}
+
+.weekly-goal-chart__legend--completed {
+    bottom: 15%;
+    left: 4%;
+}
+
+.weekly-goal-chart__legend--remaining {
+    top: 25%;
+    right: 1%;
+}
+
+.weekly-goal-chart__dot {
+    width: 5px;
+    height: 5px;
+
+    border-radius: 50%;
+}
+
+.weekly-goal-chart__dot--completed {
+    background: #0b23f4;
+}
+
+.weekly-goal-chart__dot--remaining {
+    background: #adb8ff;
+}

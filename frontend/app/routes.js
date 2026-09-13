@@ -1,9 +1,11 @@
-import { index, route } from "@react-router/dev/routes";
+import { layout, route } from "@react-router/dev/routes";
 
 export default [
-  index("routes/index.jsx"),
-  route("login", "routes/login.jsx"),
-  route("dashboard", "routes/dashboard.jsx"),
-  route("profile", "routes/profile.jsx"),
-  route("*", "routes/not-found.jsx"),
+    route("login?", "pages/login.jsx"),
+
+    layout("layouts/protected.jsx", [
+        route("dashboard", "pages/dashboard.jsx"),
+        route("profile", "pages/profile.jsx"),
+        route("*", "pages/not-found.jsx"),
+    ]),
 ];

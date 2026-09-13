@@ -1,0 +1,226 @@
+/* =========================================================
+   LOGIN CARD
+   Figma :
+   398 × 617
+   x = 100
+   y = 229.406
+   ========================================================= */
+
+.login-card {
+    position: absolute;
+    top: 229.406px;
+    left: 100px;
+
+    width: 398px;
+    height: 617px;
+
+    border-radius: 20px;
+
+    background: #ffffff;
+}
+
+
+/* =========================================================
+   TITLE
+   ========================================================= */
+
+.login-card__title {
+    position: absolute;
+    top: 41px;
+    left: 40px;
+
+    width: 318px;
+
+    margin: 0;
+
+    color: #0b23f4;
+
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 32px;
+}
+
+
+/* =========================================================
+   SUBTITLE
+   ========================================================= */
+
+.login-card__subtitle {
+    position: absolute;
+    top: 149px;
+    left: 40px;
+
+    margin: 0;
+
+    color: #111111;
+
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 24px;
+}
+
+
+/* =========================================================
+   FORM
+   ========================================================= */
+
+.login-form {
+    position: absolute;
+    inset: 0;
+}
+
+
+/* =========================================================
+   FIELDS
+   ========================================================= */
+
+.login-form__field {
+    position: absolute;
+    left: 40px;
+
+    width: 316.5px;
+}
+
+.login-form__field:nth-of-type(1) {
+    top: 199px;
+}
+
+.login-form__field:nth-of-type(2) {
+    top: 306px;
+}
+
+.login-form__field label {
+    display: block;
+
+    height: 17px;
+
+    margin: 0 0 8.25px;
+
+    color: #707070;
+
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 17px;
+}
+
+.login-form__field input {
+    display: block;
+
+    width: 316.5px;
+    height: 57.5px;
+
+    margin: 0;
+    padding: 0 14px;
+
+    border: 0.5px solid #717171;
+    border-radius: 9.75px;
+
+    outline: none;
+
+    background: #ffffff;
+    color: #111111;
+
+    font-size: 16px;
+}
+
+.login-form__field input:focus {
+    border-color: #0b23f4;
+}
+
+
+/* =========================================================
+   ERROR
+   ========================================================= */
+
+.login-form__error {
+    position: absolute;
+    top: 398px;
+    left: 40px;
+
+    width: 318px;
+
+    margin: 0;
+
+    color: #c62828;
+
+    font-size: 12px;
+    line-height: 16px;
+}
+
+
+/* =========================================================
+   LOGIN BUTTON
+   ========================================================= */
+
+.login-form__button {
+    position: absolute;
+    top: 429px;
+    left: 40px;
+
+    width: 318px;
+    height: 51px;
+
+    margin: 0;
+    padding: 0;
+
+    border: 0;
+    border-radius: 10px;
+
+    background: #0b23f4;
+    color: #e7e7e7;
+
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 51px;
+
+    text-align: center;
+
+    cursor: pointer;
+}
+
+.login-form__button:disabled {
+    cursor: default;
+    opacity: 0.65;
+}
+
+
+/* =========================================================
+   FORGOT PASSWORD
+   ========================================================= */
+
+.login-card__forgot-password {
+    position: absolute;
+    top: 518px;
+    left: 40px;
+
+    margin: 0;
+    padding: 0;
+
+    border: 0;
+
+    background: transparent;
+    color: #111111;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+
+    text-align: left;
+
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   768px HEIGHT SUPPORT
+
+   110 + 617 = 727px
+   → toute la carte reste visible dans 768px.
+   ========================================================= */
+
+@media (max-height: 850px) {
+    .login-card {
+        top: 110px;
+    }
+}

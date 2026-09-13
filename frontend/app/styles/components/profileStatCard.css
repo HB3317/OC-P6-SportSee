@@ -1,0 +1,41 @@
+.profile-stat-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    width: 100%;
+    min-height: clamp(94px, 7.15vw, 125px);
+
+    padding: 0 clamp(24px, 2.01vw, 38px);
+
+    border-radius: 10px;
+
+    background: #0b23f4;
+    color: #ffffff;
+}
+
+.profile-stat-card__label {
+    margin: 0 0 clamp(14px, 1.25vw, 22px);
+
+    font-size: clamp(11px, 0.97vw, 16px);
+    font-weight: 400;
+}
+
+.profile-stat-card__value {
+    margin: 0;
+
+    font-size: clamp(20px, 1.67vw, 29px);
+    font-weight: 500;
+}
+
+.profile-stat-card__value span {
+    font-size: clamp(11px, 1vw, 17px);
+    font-weight: 400;
+}
+
+@media (max-width: 1100px) {
+    .profile-stat-card {
+        padding-right: 20px;
+        padding-left: 20px;
+    }
+}

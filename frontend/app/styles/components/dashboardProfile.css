@@ -1,0 +1,73 @@
+.dashboard-profile {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: clamp(165px, 12.6vw, 220px);
+    margin-top: clamp(30px, 2.6vw, 50px);
+    border-radius: 20px;
+
+    background: linear-gradient(
+        to bottom,
+        #ffffff 0%,
+        rgba(255, 255, 255, 0) 100%
+    );
+}
+
+.dashboard-profile .user-identity {
+    margin-left: clamp(30px, 3.6vw, 60px);
+}
+
+.dashboard-profile .user-identity__picture {
+    width: clamp(90px, 7.2vw, 125px);
+    height: clamp(102px, 8.1vw, 140px);
+}
+
+.dashboard-profile .user-identity__content {
+    margin-left: clamp(25px, 2.7vw, 45px);
+}
+
+.dashboard-profile .user-identity__name {
+    font-size: clamp(18px, 1.4vw, 24px);
+}
+
+.dashboard-profile .user-identity__member {
+    font-size: clamp(9px, 0.7vw, 12px);
+}
+
+.dashboard-profile__distance {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+    margin-right: clamp(30px, 3.6vw, 60px);
+}
+
+.dashboard-profile__distance-label {
+    margin-right: clamp(20px, 2.4vw, 40px);
+    color: #707070;
+    font-size: clamp(9px, 0.7vw, 12px);
+    white-space: nowrap;
+}
+
+.dashboard-profile__distance-value {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: clamp(150px, 12.6vw, 210px);
+    height: clamp(78px, 6.2vw, 105px);
+    border-radius: 10px;
+    background: #0b23f4;
+    color: #ffffff;
+    font-size: clamp(21px, 1.65vw, 28px);
+    font-weight: 500;
+}
+
+.dashboard-profile__distance-value span {
+    margin-left: 4px;
+    font-size: clamp(10px, 0.8vw, 14px);
+    font-weight: 400;
+}
+
+.dashboard-profile__status {
+    margin-left: 52px;
+}
